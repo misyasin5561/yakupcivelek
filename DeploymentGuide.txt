@@ -1,0 +1,86 @@
+🚀 Web Sitesi Dağıtım Kılavuzu
+===========================
+
+📋 Hazırlık:
+dist/ dizinine zaten sahip olduğunuzdan emin olun — bu, web sitenizin son yapısını içerir
+
+💡 Bulut Platformlarına Dağıtım (Önerilir):
+
+🌟 Vercel (vercel.com) – En Kolay
+1. vercel.com'a gidin ve kaydolun
+2. "Yeni Proje"ye tıklayın
+3. "Tüm Şablonları Gözat" → "Statik" seçin
+4. dist/ klasörünü yükleme alanına sürükleyip bırakın
+5. Bir proje adı girin, "Dağıt"a tıklayın
+6. Dakikalar içinde ücretsiz bir HTTPS URL'si edinin!
+
+☁️ Cloudflare Pages (pages.cloudflare.com) – En Hızlı
+1. pages.cloudflare.com'a gidin ve giriş yapın
+2. "Bir proje oluştur" → "Varlıkları yükle"ye tıklayın
+3. dist/ klasörünü zipleyin
+4. Zip dosyasını yükleyin
+5. Bir proje adı belirleyin, "Siteyi dağıt"a tıklayın
+6. Küresel CDN hızlandırmasının tadını çıkarın!
+
+🔥 Netlify (netlify.com) – Kullanıcı Dostu
+1. netlify.com'a gidin ve kaydolun
+2. dist/ klasörünü ana sayfa yükleme alanına sürükleyip bırakın
+3. Yüklemenin tamamlanmasını bekleyin
+4. Rastgele bir alan adı alacaksınız (ayarlar içinde özelleştirilebilir)
+
+📘 GitHub Pages (pages.github.com) – Ücretsiz ve Güvenilir
+1. GitHub'da yeni bir depo oluşturun
+2. dist/ klasörünün içeriğini depoya yükleyin
+3. Depo Ayarları → Sayfalar'a gidin
+4. "Bir daldan dağıt" → ana dalı seçin
+5. Sitenize username.github.io/repository-name adresinden erişin
+
+---
+
+🔧 Gelişmiş Dağıtım (Geliştiriciler için):
+
+Git Tabanlı Otomatik Dağıtım
+1. Tüm projeyi (kaynak kod dahil) GitHub/GitLab'a gönderin
+2. Depoyu Vercel/Netlify ile bağlayın
+3. Yapı ayarlarını yapılandırın:
+   - Yapı komutu: npm run build
+   - Yayın dizini: dist
+   - Node.js sürümü: 16.x veya daha yüksek
+4. Her gönderi otomatik olarak yapı ve dağıtımı tetikleyecektir
+
+Geleneksel Sunucu Dağıtımı
+Kendi sunucunuz varsa:
+1. dist/ dizinindeki tüm dosyaları sunucunuzun web köküne yükleyin
+2. Sunucunun statik dosya barındırmayı desteklediğinden emin olun
+3. Web sitenize alan adınız üzerinden erişin
+
+---
+
+💰 Fiyatlandırma Bilgisi:
+- Vercel: Ücretsiz plan kişisel kullanım için yeterlidir
+- Cloudflare Pages: Tamamen ücretsiz, sınırsız
+- Netlify: Ücretsiz plan 100GB bant genişliği/ay içerir
+- GitHub Pages: Tamamen ücretsiz, 100GB bant genişliği/ay
+
+---
+
+🎯 Öneriler:
+- Yeni Başlayanlar: Vercel veya Netlify (sürükle-bırak yükleme)
+- Hız odaklı: Cloudflare Pages
+- Uzun vadeli projeler: GitHub Pages
+- Geliştiriciler: Git Tabanlı Otomatik Dağıtım
+
+---
+
+⚡ İpuçları:
+- Tüm platformlar ücretsiz HTTPS sertifikaları sağlar
+- Özel alan adları bağlayabilirsiniz (bazıları ücretli plan gerektirir)
+- Dağıtımdan sonra web sitenizi farklı cihazlarda test edin
+
+---
+
+🆘 Sorun Giderme:
+1. dist/ içeriğini yüklediğinizden emin olun, tüm projeyi değil
+2. index.html'nin kök dizinde olduğundan emin olun
+3. Barındırma platformundaki hata günlüklerini inceleyin
+4. Tüm dosyaların doğru yüklendiğinden emin olun

@@ -1,0 +1,32 @@
+📂 Dizin Yapısı:
+├── dist/            ⭐ Bu, üretim yapısıdır (doğrudan kullanım için önerilir)
+│   ├── index.html   → Web sitesini önizlemek için bu dosyayı bir tarayıcıda açın
+│   ├── assets/      → Paketlenmiş CSS, JS ve diğer kaynak dosyaları
+│   └── ...
+├── src/             📝 Kaynak kod dizini (geliştirme ve değiştirme için)
+│   ├── components/  → React bileşenleri
+│   ├── App.jsx      → Ana uygulama bileşeni
+│   ├── index.js     → Giriş dosyası
+│   └── ...
+├── package.json     📦 Proje bağımlılık yapılandırması
+├── README.md        📖 Proje dokümantasyonu
+└── ...
+
+🚀 Hızlı Başlangıç (İki Seçenek):
+Seçenek 1: Doğrudan Kullanım (Yeni Başlayanlar için Önerilir)
+1. dist/ dizinine gidin
+2. index.html dosyasına çift tıklayın
+3. Web sitesi tarayıcınızda açılacaktır!
+
+Seçenek 2: Geliştirme Modu (Kodlama Deneyimi Olan Kullanıcılar için)
+1. Node.js'nin yüklü olduğundan emin olun (önerilen sürüm: 16+)
+2. Proje kök dizininde terminal/komut satırını açın
+3. Çalıştırın: npm install
+4. Çalıştırın: npm start
+5. Geliştirme sunucusu tarayıcınızda otomatik olarak açılacaktır
+
+💡 İpuçları:
+- dist/ dizini optimize edilmiş yapıyı içerir ve doğrudan bir sunucuya dağıtılabilir
+- Kök seviyesindeki index.html son sürüm değildir — her zaman dist/ içindeki sürümü kullanın
+- Kodu değiştirmek için src/ içindeki dosyaları düzenleyin ve projeyi yeniden oluşturun
+- Proje TypeScript ve Tailwind CSS teknoloji yığını kullanır
